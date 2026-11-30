@@ -156,7 +156,7 @@ O painel responde às consultas de apoio à decisão do projeto, com filtros por
 2. **Subiu ou caiu em relação ao semestre anterior?** Variação semestral em %.
 3. **Onde é mais caro?** Preço médio por município.
 
-**Link do painel publicado:** _(https://app.powerbi.com/groups/me/reports/c4916095-7af2-4a43-aeb7-4e69f0660bd8/analisecombustiveis1?experience=power-bi
+**Link do painel publicado:** _(https://app.powerbi.com/view?r=eyJrIjoiMTI2NDc4ODQtMzJjZS00ZjU0LWFlMjYtM2U2YzI5Y2JiNTY5IiwidCI6IjI2MTViMWY1LWYyZTEtNGQ5Mi05YWM2LTNiOTc5OWY5ZjkzYiJ9
  )
 
 ### Medidas DAX
